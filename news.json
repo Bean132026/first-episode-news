@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:09+00:00",
+ "updated": "2026-12-29T11:28+00:00",
  "items": [
   {
    "title": "Silent Hill f Manga About Fox Mask Delayed to February 2027",
@@ -10,7 +10,9 @@
      "https://www.animenewsnetwork.com/news/2026-12-29/silent-hill-f-manga-about-fox-mask-delayed-to-february-2027/.245326"
     ]
    ],
-   "tab": "Latest"
+   "tab": "Confirmed",
+   "summary": "The Silent Hill f manga focusing on the Fox Mask has been delayed until February 2027.",
+   "by_ai": true
   },
   {
    "title": "Moriarty the Patriot Manga Takes 1-Issue Break",
@@ -21,7 +23,9 @@
      "https://www.animenewsnetwork.com/news/2026-12-29/moriarty-the-patriot-manga-takes-1-issue-break/.245303"
     ]
    ],
-   "tab": "Latest"
+   "tab": "Latest",
+   "summary": "The Moriarty the Patriot manga is taking a one-issue break.",
+   "by_ai": true
   },
   {
    "title": "'Kyouran Reijou Nia Liston' Unveils Supporting Cast, Theme Songs, Third Promo for Second Cour",
@@ -32,7 +36,9 @@
      "https://myanimelist.net/news/75108513?_location=rss"
     ]
    ],
-   "tab": "Latest"
+   "tab": "Confirmed",
+   "summary": "The second cour of the Kyouran Reijou Nia Liston anime revealed its supporting cast, theme songs, and a third promotional video.",
+   "by_ai": true
   },
   {
    "title": "Under Ninja Manga to Enter Final Arc in March After 3-Month Hiatus",
@@ -43,7 +49,9 @@
      "https://animecorner.me/under-ninja-manga-to-enter-final-arc-in-march-after-3-month-hiatus/"
     ]
    ],
-   "tab": "Latest"
+   "tab": "Confirmed",
+   "summary": "Following a three-month hiatus, the Under Ninja manga will enter its final arc in March.",
+   "by_ai": true
   },
   {
    "title": "The Apothecary Diaries Cover Prompts CanCam's First-Ever Reprint for an Anime or Manga Collaboration",
@@ -54,7 +62,9 @@
      "https://animecorner.me/the-apothecary-diaries-cancam-issue-reprint/"
     ]
    ],
-   "tab": "Latest"
+   "tab": "Records",
+   "summary": "A collaboration with The Apothecary Diaries caused CanCam to feature its first-ever reprint for an anime or manga.",
+   "by_ai": true
   },
   {
    "title": "The Apothecary Diaries Movie Tops 2.8 Billion Yen in 17 Days in Japan",
@@ -65,7 +75,9 @@
      "https://animecorner.me/the-apothecary-diaries-movie-tops-2-8-billion-yen-in-17-days-in-japan/"
     ]
    ],
-   "tab": "Sequel chances"
+   "tab": "Records",
+   "summary": "The Apothecary Diaries movie earned over 2.8 billion yen in Japan within 17 days.",
+   "by_ai": true
   },
   {
    "title": "Jujutsu Kaisen Season 3 Wins Top Prize at ABEMA's Japan Anime Trend Awards 2026",
@@ -76,7 +88,9 @@
      "https://animecorner.me/jujutsu-kaisen-season-3-wins-top-prize-at-abemas-japan-anime-trend-awards-2026/"
     ]
    ],
-   "tab": "Latest"
+   "tab": "Records",
+   "summary": "Jujutsu Kaisen Season 3 won the top prize at ABEMA's Japan Anime Trend Awards 2026.",
+   "by_ai": true
   },
   {
    "title": "BanG Dream! MyGO!!!!! // Ave Mujica Anime Releases Countdown Video Starring Sakiko Togawa",
@@ -87,11 +101,12 @@
      "https://animecorner.me/bang-dream-mygo-ave-mujica-anime-releases-countdown-video-starring-sakiko-togawa/"
     ]
    ],
-   "tab": "Latest"
+   "tab": "Confirmed",
+   "summary": "A countdown video starring Sakiko Togawa was released for the BanG Dream! MyGO!!!!! // Ave Mujica anime.",
+   "by_ai": true
   },
   {
    "title": "'Ippon' Again! Creator Yu Muraoka Launches Lacrosse Manga",
-   "text": "Hoshikuzu Cross launches on January 10",
    "date": "2026-12-29",
    "sources": [
     [
@@ -99,11 +114,12 @@
      "https://www.animenewsnetwork.com/news/2026-12-29/ippon-again-creator-yu-muraoka-launches-lacrosse-manga/.245328"
     ]
    ],
-   "tab": "Latest"
+   "tab": "Confirmed",
+   "summary": "Creator Yu Muraoka is launching a new lacrosse manga titled Hoshikuzu Cross on January 10.",
+   "by_ai": true
   },
   {
    "title": "Nia Liston: The Merciless Maiden Anime's New Video Reveals More Cast, New Theme Songs",
-   "text": "Ryōta Ōsaka, Jun Kasama, Mariya Ise, Daisuke Hirakawa join cast in 2nd part",
    "date": "2026-12-29",
    "sources": [
     [
@@ -111,11 +127,12 @@
      "https://www.animenewsnetwork.com/news/2026-12-29/nia-liston-the-merciless-maiden-anime-new-video-reveals-more-cast-new-theme-songs/.245329"
     ]
    ],
-   "tab": "Confirmed"
+   "tab": "Confirmed",
+   "summary": "New cast members and theme songs were announced for the second part of the Nia Liston: The Merciless Maiden anime.",
+   "by_ai": true
   },
   {
    "title": "Yū Ōhashi, Teito Yuzuriha to Launch Topman Manga on January 12",
-   "text": "Manga about legendary hitman forced to topple corrupt government",
    "date": "2026-12-29",
    "sources": [
     [
@@ -123,11 +140,12 @@
      "https://www.animenewsnetwork.com/news/2026-12-29/yu-ohashi-teito-yuzuriha-to-launch-topman-manga-on-january-12/.245327"
     ]
    ],
-   "tab": "Latest"
+   "tab": "Confirmed",
+   "summary": "Yū Ōhashi and Teito Yuzuriha are launching a manga about a legendary hitman targeting a corrupt government on January 12.",
+   "by_ai": true
   },
   {
    "title": "Ace of the Diamond Act II Season 2 Ends, Brings Anime to 203 Episodes",
-   "text": "Ace of the Diamond Act II Season 2 concludes with Episode 25, bringing the TV anime to 203 episodes since its October 2013 debut.",
    "date": "2026-12-29",
    "sources": [
     [
@@ -135,7 +153,9 @@
      "https://animecorner.me/ace-of-the-diamond-act-ii-season-2-finale/"
     ]
    ],
-   "tab": "Latest"
+   "tab": "Confirmed",
+   "summary": "Ace of the Diamond Act II Season 2 concluded with its 25th episode, bringing the total TV anime episode count to 203.",
+   "by_ai": true
   },
   {
    "title": "The Happiest In The World! Manga Ends in Next Chapter",
@@ -146,7 +166,9 @@
      "https://www.animenewsnetwork.com/news/2026-12-28/the-happiest-in-the-world-manga-ends-in-next-chapter/.245308"
     ]
    ],
-   "tab": "Latest"
+   "tab": "Confirmed",
+   "summary": "The Happiest In The World! manga is ending in its next chapter.",
+   "by_ai": true
   },
   {
    "title": "Heavenly Delusion Manga Enters Final Arc",
@@ -157,7 +179,9 @@
      "https://www.animenewsnetwork.com/news/2026-12-28/heavenly-delusion-manga-enters-final-arc/.245189"
     ]
    ],
-   "tab": "Latest"
+   "tab": "Confirmed",
+   "summary": "The Heavenly Delusion manga has entered its final arc.",
+   "by_ai": true
   },
   {
    "title": "Variety: Sony Removes 103-Minute Unofficial AI-Generated Demon Slayer Video",
@@ -168,7 +192,9 @@
      "https://www.animenewsnetwork.com/news/2026-12-28/variety-sony-removes-103-minute-unofficial-ai-generated-demon-slayer-video/.245315"
     ]
    ],
-   "tab": "Latest"
+   "tab": "Latest",
+   "summary": "Sony removed an unofficial 103-minute AI-generated Demon Slayer video.",
+   "by_ai": true
   },
   {
    "title": "fhána Band to Go on Hiatus After April 2027",
@@ -183,7 +209,9 @@
      "https://myanimelist.net/news/75105760?_location=rss"
     ]
    ],
-   "tab": "Latest"
+   "tab": "Confirmed",
+   "summary": "The band fhána will go on hiatus following April 2027.",
+   "by_ai": true
   },
   {
    "title": "Kimi to Hanabi to Yakusoku to Manga Adaptation Ends",
@@ -194,7 +222,9 @@
      "https://www.animenewsnetwork.com/news/2026-12-28/kimi-to-hanabi-to-yakusoku-to-manga-adaptation-ends/.245184"
     ]
    ],
-   "tab": "Latest"
+   "tab": "Confirmed",
+   "summary": "The Kimi to Hanabi to Yakusoku to manga adaptation has ended.",
+   "by_ai": true
   },
   {
    "title": "6 MechaComic Original Manga Gets Live-Action Shorts on TikTok",
@@ -205,7 +235,9 @@
      "https://www.animenewsnetwork.com/news/2026-12-28/6-mechacomic-original-manga-gets-live-action-shorts-on-tiktok/.245261"
     ]
    ],
-   "tab": "Latest"
+   "tab": "Confirmed",
+   "summary": "Six MechaComic original manga are receiving live-action shorts on TikTok.",
+   "by_ai": true
   },
   {
    "title": "Hollywood Actor Lance Henriksen Dies at 86",
@@ -216,7 +248,9 @@
      "https://www.animenewsnetwork.com/news/2026-12-28/hollywood-actor-lance-henriksen-dies-at-86/.245290"
     ]
    ],
-   "tab": "Latest"
+   "tab": "Latest",
+   "summary": "Hollywood actor Lance Henriksen has passed away at the age of 86.",
+   "by_ai": true
   },
   {
    "title": "Nintendo Files Patent Application for AI-powered Game Data Compression Technology",
@@ -227,7 +261,9 @@
      "https://www.animenewsnetwork.com/news/2026-12-28/nintendo-files-patent-application-for-ai-powered-game-data-compression-technology/.245198"
     ]
    ],
-   "tab": "Latest"
+   "tab": "Latest",
+   "summary": "Nintendo filed a patent application for AI-powered game data compression technology.",
+   "by_ai": true
   },
   {
    "title": "Tokyopop Licenses 3 BL Manga, 4 Tokyopop Kids Titles, Kilala Princess Deluxe Omnibus",
@@ -238,7 +274,9 @@
      "https://www.animenewsnetwork.com/news/2026-12-28/tokyopop-licenses-3-bl-manga-4-tokyopop-kids-titles-kilala-princess-deluxe-omnibus/.245223"
     ]
    ],
-   "tab": "Latest"
+   "tab": "Confirmed",
+   "summary": "Tokyopop has licensed three BL manga, four kids titles, and the Kilala Princess Deluxe Omnibus.",
+   "by_ai": true
   },
   {
    "title": "The Apothecary Diaries Anime Film Drops to #3, Chiikawa Anime Film Stays at #4",
@@ -249,7 +287,9 @@
      "https://www.animenewsnetwork.com/news/2026-12-28/the-apothecary-diaries-anime-film-drops-to-no.3-chiikawa-anime-film-stays-at-no.4/.245129"
     ]
    ],
-   "tab": "Latest"
+   "tab": "Latest",
+   "summary": "The Apothecary Diaries anime film dropped to number three, while the Chiikawa anime film remained at number four.",
+   "by_ai": true
   },
   {
    "title": "The Winter 2027 Anime Trailer Watch Party Premieres Tonight!",
@@ -260,7 +300,9 @@
      "https://www.animenewsnetwork.com/watch/2026-12-28/the-winter-2027-anime-trailer-party-premieres-tonight/.245311"
     ]
    ],
-   "tab": "Confirmed"
+   "tab": "Latest",
+   "summary": "The Winter 2027 Anime Trailer Watch Party is scheduled to premiere tonight.",
+   "by_ai": true
   },
   {
    "title": "Viz Adds Frieren: Beyond Journey's End Manga Mini-Series in English",
@@ -271,7 +313,9 @@
      "https://www.animenewsnetwork.com/news/2026-12-28/viz-adds-frieren-beyond-journey-end-manga-mini-series-in-english/.245183"
     ]
    ],
-   "tab": "Latest"
+   "tab": "Confirmed",
+   "summary": "Viz Media added the Frieren: Beyond Journey's End manga mini-series in English.",
+   "by_ai": true
   },
   {
    "title": "Monster Strike's Mera×Death: Shinigami to Boku no Ijō na Koi Anime Streams 1st 2 Episodes Early on YouTube",
@@ -282,7 +326,9 @@
      "https://www.animenewsnetwork.com/news/2026-12-28/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-streams-1st-2-episodes-early-on-/.245304"
     ]
    ],
-   "tab": "Latest"
+   "tab": "Confirmed",
+   "summary": "The first two episodes of the Monster Strike spin-off anime are streaming early on YouTube.",
+   "by_ai": true
   },
   {
    "title": "Live-Action This World is Worth Fighting For Series' Trailer Reveals Theme Song by Asian Kung-fu Generation, January 7 Debut",
@@ -293,7 +339,9 @@
      "https://www.animenewsnetwork.com/news/2026-12-28/live-action-this-world-is-worth-fighting-for-series-trailer-reveals-theme-song-by-asian-kung-fu-/.245211"
     ]
    ],
-   "tab": "Confirmed"
+   "tab": "Confirmed",
+   "summary": "The live-action This World is Worth Fighting For series debuts on January 7 with a theme song by Asian Kung-fu Generation.",
+   "by_ai": true
   },
   {
    "title": "HIDIVE to Stream Tsugumi Project Anime",
@@ -308,7 +356,9 @@
      "https://animecorner.me/hidive-tsugumi-project-january-7-premiere/"
     ]
    ],
-   "tab": "Latest"
+   "tab": "Confirmed",
+   "summary": "HIDIVE announced it will stream the Tsugumi Project anime.",
+   "by_ai": true
   },
   {
    "title": "OceanVeil Streams Flip Flappers Anime From January 1",
@@ -319,7 +369,9 @@
      "https://www.animenewsnetwork.com/news/2026-12-28/oceanveil-streams-flip-flappers-anime-from-january-1/.245295"
     ]
    ],
-   "tab": "Latest"
+   "tab": "Confirmed",
+   "summary": "OceanVeil will begin streaming the Flip Flappers anime starting January 1.",
+   "by_ai": true
   },
   {
    "title": "One-Punch Man Season 3 Part 2 Streams on Hulu in U.S., Disney+ in Canada on January 9",
@@ -330,7 +382,9 @@
      "https://www.animenewsnetwork.com/news/2026-12-28/one-punch-man-season-3-part-2-streams-on-hulu-in-u.s-disney-in-canada-on-january-9/.245277"
     ]
    ],
-   "tab": "Latest"
+   "tab": "Confirmed",
+   "summary": "One-Punch Man Season 3 Part 2 will stream on Hulu in the U.S. and Disney+ in Canada on January 9.",
+   "by_ai": true
   },
   {
    "title": "A Certain Dark Item ‒ Episode 11",
@@ -341,7 +395,9 @@
      "https://www.animenewsnetwork.com/review/a-certain-dark-item/episode-11/.245285"
     ]
    ],
-   "tab": "Latest"
+   "tab": "Latest",
+   "summary": "Episode 11 of A Certain Dark Item has been released.",
+   "by_ai": true
   },
   {
    "title": "Oceanveil Streams 'In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked' Anime",
