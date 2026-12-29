@@ -1,5 +1,5 @@
 # The news robot. It reads news feeds, keeps the source links and writes news.json.
-import datetime, email.utils, html, json, os, re, urllib.request
+import datetime, email.utils, html, json, os, re, time, urllib.error, urllib.request
 import xml.etree.ElementTree as ET
 
 FEEDS = {
@@ -9,7 +9,26 @@ FEEDS = {
     "Anime Corner": "https://animecorner.me/feed/",
 }
 TABS = ["Confirmed", "Leaks", "Rumours", "Sequel chances", "Cancelled", "Records", "Latest"]
-MODEL = "gemini-3.5-flash-lite"
+# The second one is tried if the first stays busy.
+MODELS = ["gemini-3.5-flash-lite", "gemini-flash-lite-latest"]
+
+def ask_google(body, key):
+    waits = [20, 40]
+    for n, model in enumerate(MODELS):
+        for wait in waits + [None]:
+            try:
+                return fetch(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                             body, {"Content-Type": "application/json", "x-goog-api-key": key})
+            except urllib.error.HTTPError as e:
+                # 429 and 5xx mean "busy, try later". Anything else is a real problem.
+                if e.code not in (429, 500, 502, 503, 504):
+                    raise
+                print("AI busy:", model, e.code)
+                if wait is None:
+                    if n == len(MODELS) - 1:
+                        raise
+                else:
+                    time.sleep(wait)
 
 def fetch(url, data=None, headers=None):
     head = {"User-Agent": "FirstEpisodeNews/1.0", **(headers or {})}
@@ -73,9 +92,7 @@ def ai(items, key):
               'Answer with a JSON list of {"id","summary","tab"}.\n' + json.dumps(ask))
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"responseMimeType": "application/json"}}
-    reply = json.loads(fetch(f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent",
-                             json.dumps(body).encode(),
-                             {"Content-Type": "application/json", "x-goog-api-key": key}))
+    reply = json.loads(ask_google(json.dumps(body).encode(), key))
     for r in json.loads(reply["candidates"][0]["content"]["parts"][0]["text"]):
         if isinstance(r, dict) and isinstance(r.get("id"), int) and 0 <= r["id"] < len(items):
             x = items[r["id"]]
