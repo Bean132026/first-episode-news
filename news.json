@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:03+00:00",
+ "updated": "2026-12-31T19:04+00:00",
  "items": [
   {
    "title": "The Fall 2026 Anime That Never Won a Week but Never Left the Top Ten",
@@ -107,6 +107,36 @@
    ],
    "tab": "Latest",
    "summary": "A review notes that the Ave Mujica Prima Aurora anime movie exceeded expectations. It proved to be much more than just content that could have simply been an email.",
+   "by_ai": true
+  },
+  {
+   "title": "Rock Band Unison Square Garden Returns From Hiatus With March Concerts",
+   "date": "2026-12-31",
+   "sources": [
+    [
+     "Anime News Network",
+     "https://www.animenewsnetwork.com/news/2026-12-31/rock-band-unison-square-garden-returns-from-hiatus-with-march-concerts/.245362"
+    ],
+    [
+     "MyAnimeList",
+     "https://myanimelist.net/news/75117957?_location=rss"
+    ]
+   ],
+   "tab": "Confirmed",
+   "summary": "Rock band Unison Square Garden is returning from hiatus with a series of concerts in March. Vocalist and guitarist Kosuke Saito and bass guitarist Tomoya Tabuchi will perform without drummer Takao Suzuki.",
+   "by_ai": true
+  },
+  {
+   "title": "Frieren, BokuYaba, My Hero Academia, Demon Slayer and More Celebrate New Year 2027 With Anime and Manga Illustrations",
+   "date": "2026-12-31",
+   "sources": [
+    [
+     "Anime Corner",
+     "https://animecorner.me/anime-manga-new-year-2027-illustrations/"
+    ]
+   ],
+   "tab": "Latest",
+   "summary": "Anime studios and manga artists for series such as Frieren, My Hero Academia, and Demon Slayer celebrated the arrival of 2027 by releasing special New Year illustrations.",
    "by_ai": true
   },
   {
@@ -1553,32 +1583,6 @@
    ],
    "tab": "Confirmed",
    "summary": "The final season of Black Clover has been officially announced with a teaser visual, character design, and voice actor for Lucius Zogratis.",
-   "by_ai": true
-  },
-  {
-   "title": "A Tale of the Secret Saint Season 2 Announced, Special Cast Event Set for July 2027",
-   "date": "2026-12-26",
-   "sources": [
-    [
-     "Anime Corner",
-     "https://animecorner.me/a-tale-of-the-secret-saint-season-2-announced/"
-    ]
-   ],
-   "tab": "Confirmed",
-   "summary": "A second season of A Tale of the Secret Saint has been announced, along with a special cast event scheduled for July 2027.",
-   "by_ai": true
-  },
-  {
-   "title": "Cosmic Princess Kaguya Spin-Off Manga Gets Anime Adaptation by Film's Production Team",
-   "date": "2026-12-26",
-   "sources": [
-    [
-     "Anime Corner",
-     "https://animecorner.me/cosmic-princess-kaguya-spin-off-cho-kaguya-meshi-anime/"
-    ]
-   ],
-   "tab": "Confirmed",
-   "summary": "A spin-off manga for Cosmic Princess Kaguya is getting an anime adaptation produced by the film's original production team.",
    "by_ai": true
   }
  ]
