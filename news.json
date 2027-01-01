@@ -1,6 +1,19 @@
 {
- "updated": "2027-01-01T01:29+00:00",
+ "updated": "2027-01-01T04:15+00:00",
  "items": [
+  {
+   "title": "Voice Actress Lynn Announces Marriage",
+   "date": "2027-01-01",
+   "sources": [
+    [
+     "Anime Corner",
+     "https://animecorner.me/voice-actress-lynn-announces-marriage/"
+    ]
+   ],
+   "tab": "Confirmed",
+   "summary": "Voice actress Lynn has announced that she is married.",
+   "by_ai": true
+  },
   {
    "title": "The Fall 2026 Anime That Never Won a Week but Never Left the Top Ten",
    "date": "2026-12-31",
@@ -163,6 +176,36 @@
    ],
    "tab": "Confirmed",
    "summary": "The live-action City Hunter 2 film will begin streaming on Netflix on April 10, featuring returning leads and director Keiichirō Shiraki.",
+   "by_ai": true
+  },
+  {
+   "title": "LONA Original Anime's 1st 4 Minutes Streamed",
+   "date": "2026-12-31",
+   "sources": [
+    [
+     "Anime News Network",
+     "https://www.animenewsnetwork.com/news/2026-12-31/lona-original-anime-1st-4-minutes-streamed/.245366"
+    ]
+   ],
+   "tab": "Latest",
+   "summary": "The first four minutes of the LONA original anime by Wit Studio are being streamed.",
+   "by_ai": true
+  },
+  {
+   "title": "Voice Actor Junya Enoki Announces Marriage",
+   "date": "2026-12-31",
+   "sources": [
+    [
+     "MyAnimeList",
+     "https://myanimelist.net/news/75119815?_location=rss"
+    ],
+    [
+     "Anime Corner",
+     "https://animecorner.me/voice-actor-junya-enoki-announces-marriage-to-tv-tokyo-announcer-yuka-takezaki/"
+    ]
+   ],
+   "tab": "Confirmed",
+   "summary": "Voice actor Junya Enoki announced his marriage to TV Tokyo announcer Yuka Takezaki.",
    "by_ai": true
   },
   {
@@ -1544,45 +1587,6 @@
    ],
    "tab": "Sequel chances",
    "summary": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu gets a second season.",
-   "by_ai": true
-  },
-  {
-   "title": "Spin-off Manga 'Chou Kaguya Meshi!' Gets Anime Adaptation",
-   "date": "2026-12-26",
-   "sources": [
-    [
-     "MyAnimeList",
-     "https://myanimelist.net/news/75097208?_location=rss"
-    ]
-   ],
-   "tab": "Confirmed",
-   "summary": "The spin-off manga 'Chou Kaguya Meshi!' is receiving an anime adaptation.",
-   "by_ai": true
-  },
-  {
-   "title": "'Kidou Senshi Gundam RG: XARX-ZERO' Reveals Additional Cast, Second Promo",
-   "date": "2026-12-26",
-   "sources": [
-    [
-     "MyAnimeList",
-     "https://myanimelist.net/news/75097102?_location=rss"
-    ]
-   ],
-   "tab": "Confirmed",
-   "summary": "Additional cast members and a second promotional video have been revealed for 'Kidou Senshi Gundam RG: XARX-ZERO'.",
-   "by_ai": true
-  },
-  {
-   "title": "What Chapter Does Black Clover Season 2 End On? Where to Start the Manga After the Anime",
-   "date": "2026-12-26",
-   "sources": [
-    [
-     "Anime Corner",
-     "https://animecorner.me/black-clover-season-2-ending-chapter-where-to-continue-manga/"
-    ]
-   ],
-   "tab": "Latest",
-   "summary": "This article discusses where Black Clover Season 2 ends in the manga and where readers should start reading after finishing the anime.",
    "by_ai": true
   }
  ]
