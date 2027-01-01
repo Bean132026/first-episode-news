@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:08+00:00",
+ "updated": "2027-01-01T21:51+00:00",
  "items": [
   {
    "title": "Voice Actress Lynn Announces Marriage",
@@ -245,6 +245,19 @@
    ],
    "tab": "Confirmed",
    "summary": "The anime Everyone’s Darling Has a Secret released a new visual featuring Indigo Impulse and previewed its second ending theme song, \"promise.\"",
+   "by_ai": true
+  },
+  {
+   "title": "Blue Box Season 2 ‒ Episode 12",
+   "date": "2027-01-01",
+   "sources": [
+    [
+     "Anime News Network",
+     "https://www.animenewsnetwork.com/review/blue-box-season-2/episode-12/.245363"
+    ]
+   ],
+   "tab": "Latest",
+   "summary": "The characters enjoy their Valentine's Day together, leading to the assumption that everything will work out well.",
    "by_ai": true
   },
   {
@@ -1594,19 +1607,6 @@
    ],
    "tab": "Latest",
    "summary": "Sony takes down a 103-minute Demon Slayer AI film from YouTube and disables its X upload.",
-   "by_ai": true
-  },
-  {
-   "title": "Psyren Anime Returns March 28, 2027 With Three New Episodes",
-   "date": "2026-12-28",
-   "sources": [
-    [
-     "Anime Corner",
-     "https://animecorner.me/psyren-anime-new-episodes-announced/"
-    ]
-   ],
-   "tab": "Confirmed",
-   "summary": "The Psyren anime returns on March 28, 2027, with three new episodes.",
    "by_ai": true
   }
  ]
