@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:35+00:00",
+ "updated": "2027-01-01T10:05+00:00",
  "items": [
   {
    "title": "Voice Actress Lynn Announces Marriage",
@@ -29,6 +29,45 @@
    ],
    "tab": "Records",
    "summary": "Comiket 109 successfully ran for three days, from Tuesday to Thursday, drawing a total of 410,000 attendees.",
+   "by_ai": true
+  },
+  {
+   "title": "Happy New Year From Around the Anime World: Counting Sheep Part II",
+   "date": "2027-01-01",
+   "sources": [
+    [
+     "Anime News Network",
+     "https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-ii/.245372"
+    ]
+   ],
+   "tab": "Latest",
+   "summary": "Popular anime franchises including Chainsaw Man, My Hero Academia, and Spy x Family are featured in a New Year celebration message.",
+   "by_ai": true
+  },
+  {
+   "title": "Japan's Video Game Rankings, December 14-20",
+   "date": "2027-01-01",
+   "sources": [
+    [
+     "Anime News Network",
+     "https://www.animenewsnetwork.com/news/2027-01-01/japan-video-game-rankings-december-14-20/.245343"
+    ]
+   ],
+   "tab": "Latest",
+   "summary": "Rhythm Heaven Groove has returned to the number one spot in Japan's video game rankings for the week of December 14-20.",
+   "by_ai": true
+  },
+  {
+   "title": "Hitomi Owada and Yohei Azakami Announce Birth of First Child",
+   "date": "2027-01-01",
+   "sources": [
+    [
+     "Anime Corner",
+     "https://animecorner.me/hitomi-owada-and-yohei-azakami-announce-birth-of-first-child/"
+    ]
+   ],
+   "tab": "Latest",
+   "summary": "Voice actors Hitomi Owada and Yohei Azakami have announced the birth of their first child.",
    "by_ai": true
   },
   {
@@ -1552,49 +1591,6 @@
    ],
    "tab": "Confirmed",
    "summary": "Millennium Family anime reveals its first trailer and an April 2027 premiere.",
-   "by_ai": true
-  },
-  {
-   "title": "Blue Box Season 3 Announced With Trailer, Visual and New Cast",
-   "date": "2026-12-27",
-   "sources": [
-    [
-     "Anime Corner",
-     "https://animecorner.me/blue-box-season-3-announced/"
-    ]
-   ],
-   "tab": "Sequel chances",
-   "summary": "Blue Box Season 3 is announced with a trailer, visual, and new cast members.",
-   "by_ai": true
-  },
-  {
-   "title": "Witch Hat Atelier Kitchen & the Magic of Cooking",
-   "date": "2026-12-27",
-   "sources": [
-    [
-     "Anime Corner",
-     "https://animecorner.me/witch-hat-atelier-kitchen-the-magic-of-cooking/"
-    ]
-   ],
-   "tab": "Latest",
-   "summary": "An article explores Witch Hat Atelier Kitchen and the magic of cooking.",
-   "by_ai": true
-  },
-  {
-   "title": "Horror Manga Creator Hideshi Hino Dies at 80",
-   "date": "2026-12-26",
-   "sources": [
-    [
-     "MyAnimeList",
-     "https://myanimelist.net/news/75097842?_location=rss"
-    ],
-    [
-     "Anime Corner",
-     "https://animecorner.me/horror-manga-creator-hideshi-hino-dies-at-80/"
-    ]
-   ],
-   "tab": "Latest",
-   "summary": "Horror manga creator Hideshi Hino passes away at the age of 80.",
    "by_ai": true
   }
  ]
