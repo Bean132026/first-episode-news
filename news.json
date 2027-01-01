@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:01+00:00",
+ "updated": "2027-01-01T19:08+00:00",
  "items": [
   {
    "title": "Voice Actress Lynn Announces Marriage",
@@ -12,6 +12,10 @@
     [
      "MyAnimeList",
      "https://myanimelist.net/news/75120016?_location=rss"
+    ],
+    [
+     "Anime News Network",
+     "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-lynn-announces-marriage/.245383"
     ]
    ],
    "tab": "Confirmed",
@@ -189,6 +193,58 @@
    ],
    "tab": "Confirmed",
    "summary": "The official website for Laid-Back Camp Season 4 revealed an updated main visual and announced an April 1 debut.",
+   "by_ai": true
+  },
+  {
+   "title": "Shonen Racket Volumes 1-3 Manga Review",
+   "date": "2027-01-01",
+   "sources": [
+    [
+     "Anime News Network",
+     "https://www.animenewsnetwork.com/review/shonen-racket/volumes-1-3/.244850"
+    ]
+   ],
+   "tab": "Latest",
+   "summary": "Shonen Racket volumes 1 through 3 are reviewed as a stellar sports story that treats amnesia seriously.",
+   "by_ai": true
+  },
+  {
+   "title": "Voice Actor Maki Kawase Announces Marriage",
+   "date": "2027-01-01",
+   "sources": [
+    [
+     "Anime News Network",
+     "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-maki-kawase-announces-marriage/.245382"
+    ]
+   ],
+   "tab": "Confirmed",
+   "summary": "Voice actor Maki Kawase, known for voicing Junko Konno in Zombie Land Saga, announced her marriage via a handwritten letter.",
+   "by_ai": true
+  },
+  {
+   "title": "Zenless Zone Zero Version 3.5 Launches January 13 With Cecilia, Hugie and New Events",
+   "date": "2027-01-01",
+   "sources": [
+    [
+     "Anime Corner",
+     "https://animecorner.me/zenless-zone-zero-version-3-5-january-13-cecilia-hugie/"
+    ]
+   ],
+   "tab": "Confirmed",
+   "summary": "Zenless Zone Zero Version 3.5 launches on January 13, featuring new agents Cecilia and Hugie, alongside various anniversary events.",
+   "by_ai": true
+  },
+  {
+   "title": "Everyone’s Darling Has a Secret Reveals New Visual, Second Ending Theme Song",
+   "date": "2027-01-01",
+   "sources": [
+    [
+     "Anime Corner",
+     "https://animecorner.me/everyones-darling-has-a-secret-reveals-new-visual-second-ending-theme-song/"
+    ]
+   ],
+   "tab": "Confirmed",
+   "summary": "The anime Everyone’s Darling Has a Secret released a new visual featuring Indigo Impulse and previewed its second ending theme song, \"promise.\"",
    "by_ai": true
   },
   {
@@ -383,6 +439,10 @@
     [
      "Anime Corner",
      "https://animecorner.me/voice-actor-junya-enoki-announces-marriage-to-tv-tokyo-announcer-yuka-takezaki/"
+    ],
+    [
+     "Anime News Network",
+     "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-junya-enoki-announce-marriage-to-tv-tokyo-announcer-yuka-takezaki/.245384"
     ]
    ],
    "tab": "Confirmed",
@@ -617,6 +677,10 @@
     [
      "Anime News Network",
      "https://www.animenewsnetwork.com/news/2026-12-30/north-american-anime-manga-releases-december-27-january-2/.245310"
+    ],
+    [
+     "MyAnimeList",
+     "https://myanimelist.net/news/75122095?_location=rss"
     ]
    ],
    "tab": "Latest",
@@ -1543,58 +1607,6 @@
    ],
    "tab": "Confirmed",
    "summary": "The Psyren anime returns on March 28, 2027, with three new episodes.",
-   "by_ai": true
-  },
-  {
-   "title": "New Gridman Anime Announced With Mecha-Ude Director Okamoto, Reveals First Trailer",
-   "date": "2026-12-28",
-   "sources": [
-    [
-     "Anime Corner",
-     "https://animecorner.me/new-gridman-anime-announced/"
-    ]
-   ],
-   "tab": "Confirmed",
-   "summary": "A new Gridman anime is announced with Mecha-Ude director Okamoto, alongside its first trailer.",
-   "by_ai": true
-  },
-  {
-   "title": "Interview: Director Seiji Kishi on Maiden Blood - \"There Will Be a Lot of Blood\"",
-   "date": "2026-12-28",
-   "sources": [
-    [
-     "Anime Corner",
-     "https://animecorner.me/interview-director-seiji-kishi-on-maiden-blood-there-will-be-a-lot-of-blood/"
-    ]
-   ],
-   "tab": "Latest",
-   "summary": "Director Seiji Kishi discusses Maiden Blood in an interview, promising plenty of blood.",
-   "by_ai": true
-  },
-  {
-   "title": "Kyoto Animation's RuriDragon Anime Reveals Teaser Visual, Fall 2027 Premiere, Main Cast & Staff",
-   "date": "2026-12-28",
-   "sources": [
-    [
-     "Anime Corner",
-     "https://animecorner.me/kyoto-animations-ruri-dragon-anime-reveals-teaser-visual-fall-2027-premiere/"
-    ]
-   ],
-   "tab": "Confirmed",
-   "summary": "Kyoto Animation's RuriDragon anime reveals a teaser visual, fall 2027 premiere, main cast, and staff.",
-   "by_ai": true
-  },
-  {
-   "title": "Light Novel 'Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken' Concludes with 8th Volume",
-   "date": "2026-12-27",
-   "sources": [
-    [
-     "MyAnimeList",
-     "https://myanimelist.net/news/75102017?_location=rss"
-    ]
-   ],
-   "tab": "Latest",
-   "summary": "The light novel Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana wa Ookisugita Ken concludes with its 8th volume.",
    "by_ai": true
   }
  ]
