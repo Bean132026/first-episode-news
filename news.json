@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:15+00:00",
+ "updated": "2027-01-01T07:35+00:00",
  "items": [
   {
    "title": "Voice Actress Lynn Announces Marriage",
@@ -8,10 +8,27 @@
     [
      "Anime Corner",
      "https://animecorner.me/voice-actress-lynn-announces-marriage/"
+    ],
+    [
+     "MyAnimeList",
+     "https://myanimelist.net/news/75120016?_location=rss"
     ]
    ],
    "tab": "Confirmed",
    "summary": "Voice actress Lynn has announced that she is married.",
+   "by_ai": true
+  },
+  {
+   "title": "Comiket 109 Draws 410,000 Attendees Across 3 Days",
+   "date": "2027-01-01",
+   "sources": [
+    [
+     "Anime News Network",
+     "https://www.animenewsnetwork.com/news/2027-01-01/comiket-109-draws-410000-attendees-across-3-days/.245367"
+    ]
+   ],
+   "tab": "Records",
+   "summary": "Comiket 109 successfully ran for three days, from Tuesday to Thursday, drawing a total of 410,000 attendees.",
    "by_ai": true
   },
   {
@@ -90,6 +107,10 @@
     [
      "Anime News Network",
      "https://www.animenewsnetwork.com/news/2026-12-31/jack-of-all-trades-party-of-none-anime-2nd-season-debuts-in-july-2027/.245357"
+    ],
+    [
+     "Anime Corner",
+     "https://animecorner.me/jack-of-all-trades-party-of-none-season-2-reveals-july-2027-premiere-and-teaser-visual/"
     ]
    ],
    "tab": "Confirmed",
@@ -206,6 +227,19 @@
    ],
    "tab": "Confirmed",
    "summary": "Voice actor Junya Enoki announced his marriage to TV Tokyo announcer Yuka Takezaki.",
+   "by_ai": true
+  },
+  {
+   "title": "In Memoriam",
+   "date": "2026-12-31",
+   "sources": [
+    [
+     "Anime News Network",
+     "https://www.animenewsnetwork.com/news/2026-12-31/in-memoriam/.245151"
+    ]
+   ],
+   "tab": "Latest",
+   "summary": "A memorial tribute dedicated to those who passed away in the year 2026.",
    "by_ai": true
   },
   {
@@ -1561,32 +1595,6 @@
    ],
    "tab": "Latest",
    "summary": "Horror manga creator Hideshi Hino passes away at the age of 80.",
-   "by_ai": true
-  },
-  {
-   "title": "'Black Clover' Final Season in Production",
-   "date": "2026-12-26",
-   "sources": [
-    [
-     "MyAnimeList",
-     "https://myanimelist.net/news/75097560?_location=rss"
-    ]
-   ],
-   "tab": "Sequel chances",
-   "summary": "The final season of Black Clover is currently in production.",
-   "by_ai": true
-  },
-  {
-   "title": "'Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu' Gets Second Season",
-   "date": "2026-12-26",
-   "sources": [
-    [
-     "MyAnimeList",
-     "https://myanimelist.net/news/75097229?_location=rss"
-    ]
-   ],
-   "tab": "Sequel chances",
-   "summary": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu gets a second season.",
    "by_ai": true
   }
  ]
