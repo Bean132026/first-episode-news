@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:17+00:00",
+ "updated": "2027-01-01T16:01+00:00",
  "items": [
   {
    "title": "Voice Actress Lynn Announces Marriage",
@@ -90,6 +90,10 @@
     [
      "Anime News Network",
      "https://www.animenewsnetwork.com/news/2027-01-01/the-quintessential-quintuplets-franchise-reveals-10th-anniversary-visual-new-game-in-development/.245373"
+    ],
+    [
+     "Anime Corner",
+     "https://animecorner.me/the-quintessential-quintuplets-quintet-memorial-game-2027/"
     ]
    ],
    "tab": "Confirmed",
@@ -120,6 +124,71 @@
    ],
    "tab": "Confirmed",
    "summary": "Mushoku Tensei Season 3 Cour 2 will premiere in July 2027 and has released a teaser visual featuring the Dragon God Orsted.",
+   "by_ai": true
+  },
+  {
+   "title": "Disney+ 2027 Korean Slate Includes Live-Action Series of 3 Webtoons",
+   "date": "2027-01-01",
+   "sources": [
+    [
+     "Anime News Network",
+     "https://www.animenewsnetwork.com/news/2027-01-01/disney-2027-korean-slate-includes-live-action-series-of-3-webtoons/.245356"
+    ]
+   ],
+   "tab": "Confirmed",
+   "summary": "Disney+'s 2027 Korean slate will feature live-action series adaptations of three webtoons: Portraits of Delusion, Born Guilty, and A Man's Man.",
+   "by_ai": true
+  },
+  {
+   "title": "This Week in Games - An Ultra-Hiatus, and Interview with the Digimon Alysion Team",
+   "date": "2027-01-01",
+   "sources": [
+    [
+     "Anime News Network",
+     "https://www.animenewsnetwork.com/this-week-in-games/2027-01-01/an-ultra-hiatus-and-interview-with-the-digimon-alysion-team/.245324"
+    ]
+   ],
+   "tab": "Confirmed",
+   "summary": "White Album 2 is receiving a remaster, and the wait for it is almost over.",
+   "by_ai": true
+  },
+  {
+   "title": "Currency Reform Webtoon Gets Live-Action Series",
+   "date": "2027-01-01",
+   "sources": [
+    [
+     "Anime News Network",
+     "https://www.animenewsnetwork.com/news/2027-01-01/currency-reform-webtoon-gets-live-action-series/.245355"
+    ]
+   ],
+   "tab": "Confirmed",
+   "summary": "A currency reform webtoon about a man whose life collapses over a small amount of money is getting a live-action series.",
+   "by_ai": true
+  },
+  {
+   "title": "The Winter 2027 Anime Preview Guide",
+   "date": "2027-01-01",
+   "sources": [
+    [
+     "Anime News Network",
+     "https://www.animenewsnetwork.com/preview-guide/2027/winter/.244827"
+    ]
+   ],
+   "tab": "Latest",
+   "summary": "The Winter 2027 Anime Preview Guide highlights the adaptation of Spirit Circle along with returning shows like Shangri-La Frontier, Disney Twisted Wonderland, and Mashle.",
+   "by_ai": true
+  },
+  {
+   "title": "Laid-Back Camp Season 4's Updated Visual Unveils April 1 Debut",
+   "date": "2027-01-01",
+   "sources": [
+    [
+     "Anime News Network",
+     "https://www.animenewsnetwork.com/daily-briefs/2027-01-01/laid-back-camp-season-4-updated-visual-unveils-april-1-debut/.245379"
+    ]
+   ],
+   "tab": "Confirmed",
+   "summary": "The official website for Laid-Back Camp Season 4 revealed an updated main visual and announced an April 1 debut.",
    "by_ai": true
   },
   {
@@ -1526,71 +1595,6 @@
    ],
    "tab": "Latest",
    "summary": "The light novel Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana wa Ookisugita Ken concludes with its 8th volume.",
-   "by_ai": true
-  },
-  {
-   "title": "'Hataraku Maou-sama!' Author Begins New Light Novel",
-   "date": "2026-12-27",
-   "sources": [
-    [
-     "MyAnimeList",
-     "https://myanimelist.net/news/75101568?_location=rss"
-    ]
-   ],
-   "tab": "Latest",
-   "summary": "The author of Hataraku Maou-sama! begins a new light novel.",
-   "by_ai": true
-  },
-  {
-   "title": "Additional Cast for 'Spirit Circle' Announced",
-   "date": "2026-12-27",
-   "sources": [
-    [
-     "MyAnimeList",
-     "https://myanimelist.net/news/75101386?_location=rss"
-    ]
-   ],
-   "tab": "Confirmed",
-   "summary": "Additional cast members for Spirit Circle have been announced.",
-   "by_ai": true
-  },
-  {
-   "title": "'Odoru Sennen Kazoku' Reveals Additional Staff, First Promo, Spring 2027 Premiere",
-   "date": "2026-12-27",
-   "sources": [
-    [
-     "MyAnimeList",
-     "https://myanimelist.net/news/75101074?_location=rss"
-    ]
-   ],
-   "tab": "Confirmed",
-   "summary": "Odoru Sennen Kazoku reveals additional staff, its first promo, and a spring 2027 premiere.",
-   "by_ai": true
-  },
-  {
-   "title": "'Ao no Hako' Season 3 Announced",
-   "date": "2026-12-27",
-   "sources": [
-    [
-     "MyAnimeList",
-     "https://myanimelist.net/news/75100974?_location=rss"
-    ]
-   ],
-   "tab": "Sequel chances",
-   "summary": "Ao no Hako Season 3 has been officially announced.",
-   "by_ai": true
-  },
-  {
-   "title": "Sakamoto Days Season 2 Reveals Episode 1 Preview, Christmas Visual and Audio Drama",
-   "date": "2026-12-27",
-   "sources": [
-    [
-     "Anime Corner",
-     "https://animecorner.me/sakamoto-days-season-2-episode-1-preview/"
-    ]
-   ],
-   "tab": "Confirmed",
-   "summary": "Sakamoto Days Season 2 reveals an episode 1 preview, a Christmas visual, and an audio drama.",
    "by_ai": true
   }
  ]
