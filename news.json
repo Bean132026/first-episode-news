@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:51+00:00",
+ "updated": "2027-01-02T01:22+00:00",
  "items": [
   {
    "title": "Voice Actress Lynn Announces Marriage",
@@ -258,6 +258,32 @@
    ],
    "tab": "Latest",
    "summary": "The characters enjoy their Valentine's Day together, leading to the assumption that everything will work out well.",
+   "by_ai": true
+  },
+  {
+   "title": "Winter 2027 Simulcast List",
+   "date": "2027-01-01",
+   "sources": [
+    [
+     "MyAnimeList",
+     "https://myanimelist.net/news/75123022?_location=rss"
+    ]
+   ],
+   "tab": "Latest",
+   "summary": "A continuously updated list of television anime acquired for simulcast release during the Winter 2027 season.",
+   "by_ai": true
+  },
+  {
+   "title": "Q1 2027 Anime & Manga Licenses",
+   "date": "2027-01-01",
+   "sources": [
+    [
+     "MyAnimeList",
+     "https://myanimelist.net/news/75123018?_location=rss"
+    ]
+   ],
+   "tab": "Latest",
+   "summary": "A comprehensive list tracking anime and manga licensed in the first quarter of 2027.",
    "by_ai": true
   },
   {
@@ -1581,32 +1607,6 @@
    ],
    "tab": "Confirmed",
    "summary": "Ruri Dragon reveals its lead cast, main staff, teaser promo, and a fall 2027 premiere.",
-   "by_ai": true
-  },
-  {
-   "title": "Madoka Magica: Rebellion Returns to US Theaters January 2 Ahead of Walpurgisnacht: Rising",
-   "date": "2026-12-28",
-   "sources": [
-    [
-     "Anime Corner",
-     "https://animecorner.me/madoka-magica-rebellion-us-theaters-january-2027/"
-    ]
-   ],
-   "tab": "Latest",
-   "summary": "Madoka Magica: Rebellion returns to US theaters on January 2 ahead of Walpurgisnacht: Rising.",
-   "by_ai": true
-  },
-  {
-   "title": "Sony Takes Down 103-Minute Demon Slayer AI Film From YouTube, X Upload Also Disabled",
-   "date": "2026-12-28",
-   "sources": [
-    [
-     "Anime Corner",
-     "https://animecorner.me/sony-demon-slayer-ai-film-taken-down/"
-    ]
-   ],
-   "tab": "Latest",
-   "summary": "Sony takes down a 103-minute Demon Slayer AI film from YouTube and disables its X upload.",
    "by_ai": true
   }
  ]
