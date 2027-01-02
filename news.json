@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T13:09+00:00",
+ "updated": "2027-01-02T15:50+00:00",
  "items": [
   {
    "title": "BanG Dream! MyGO!!!!! // Ave Mujica Anime Highlights Umiri Yahata in Fifth Countdown Video",
@@ -86,6 +86,10 @@
     [
      "Anime News Network",
      "https://www.animenewsnetwork.com/interest/2027-01-02/voice-actor-aimi-tanaka-announces-marriage/.245393"
+    ],
+    [
+     "MyAnimeList",
+     "https://myanimelist.net/news/75124416?_location=rss"
     ]
    ],
    "tab": "Latest",
@@ -103,6 +107,32 @@
    ],
    "tab": "Confirmed",
    "summary": "Finnish creator Enewald launched the first chapter of their manga in Comic Zenon in both English and Japanese.",
+   "by_ai": true
+  },
+  {
+   "title": "Questry Acquires Anime Production Company Genco",
+   "date": "2027-01-02",
+   "sources": [
+    [
+     "Anime News Network",
+     "https://www.animenewsnetwork.com/news/2027-01-02/questry-acquires-anime-production-company-genco/.245368"
+    ]
+   ],
+   "tab": "Confirmed",
+   "summary": "Questry has acquired the anime production company Genco, with Tarō Maki staying on as president.",
+   "by_ai": true
+  },
+  {
+   "title": "Interview: Lotus Juice on Persona 3 Reload - \"I Don't Like to Slack Off When It Comes to Music\"",
+   "date": "2027-01-02",
+   "sources": [
+    [
+     "Anime Corner",
+     "https://animecorner.me/interview-lotus-juice-persona-3-reload-manga-barcelona-2026/"
+    ]
+   ],
+   "tab": "Latest",
+   "summary": "Musician Lotus Juice discusses returning for Persona 3 Reload, collaborating with composers, and fan reactions.",
    "by_ai": true
   },
   {
@@ -1581,32 +1611,6 @@
    ],
    "tab": "Confirmed",
    "summary": "One-Punch Man Season 3 Part 2 will stream on Hulu in the U.S. and Disney+ in Canada on January 9.",
-   "by_ai": true
-  },
-  {
-   "title": "A Certain Dark Item ‒ Episode 11",
-   "date": "2026-12-28",
-   "sources": [
-    [
-     "Anime News Network",
-     "https://www.animenewsnetwork.com/review/a-certain-dark-item/episode-11/.245285"
-    ]
-   ],
-   "tab": "Latest",
-   "summary": "Episode 11 of A Certain Dark Item has been released.",
-   "by_ai": true
-  },
-  {
-   "title": "Oceanveil Streams 'In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked' Anime",
-   "date": "2026-12-28",
-   "sources": [
-    [
-     "Anime News Network",
-     "https://www.animenewsnetwork.com/news/2026-12-28/oceanveil-streams-in-a-world-full-of-zombies-im-the-only-one-who-doesnt-get-attacked-anime/.245187"
-    ]
-   ],
-   "tab": "Confirmed",
-   "summary": "Oceanveil streams the anime In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked.",
    "by_ai": true
   }
  ]
